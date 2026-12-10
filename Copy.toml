@@ -1,0 +1,4 @@
+[workspace]
+resolver = "3"
+members = ["clr/*", "programming-rust/*"]
+exclude = ["rustlings"]
